@@ -10,7 +10,7 @@ All documents describe a **new greenfield build**. There is no legacy system to 
 
 | # | Document | Audience |
 |---|----------|----------|
-| 00 | [00-summary.md](./00-summary.md) | Everyone — elevator pitch + scope |
+| 00 | [[00-summary.md](https://github.com/baNinjaTech/Requirement-Gathering/wiki/00%E2%80%90summary)](./00-summary.md) | Everyone — elevator pitch + scope |
 | 01 | [01-platform-requirements.md](./01-platform-requirements.md) | PM, engineers, QA — features & flows |
 | 02 | [02-technical-requirements.md](./02-technical-requirements.md) | Backend, frontend, DevOps |
 | 03 | [03-ui-ux-requirements.md](./03-ui-ux-requirements.md) | Design, frontend |
